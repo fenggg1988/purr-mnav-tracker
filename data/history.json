@@ -1035,6 +1035,10 @@
   [
    "2026-12-14",
    7.41
+  ],
+  [
+   "2026-12-15",
+   7.75
   ]
  ],
  "snapshots": [
@@ -2550,6 +2554,23 @@
    "hype_per_share": 0.14602,
    "nav_per_share_gross": 9.471,
    "nav_per_share_adj": 8.376
+  },
+  {
+   "date": "2026-12-16",
+   "timestamp": "2026-12-16T03:55:10+08:00",
+   "purr_price": 7.75,
+   "hype_price": 64.4115,
+   "purr_source": "stockanalysis",
+   "market_cap": 1557750000.0,
+   "gross_nav": 2023077525.0,
+   "adj_nav": 1803077525.0,
+   "mnav_gross": 0.77,
+   "mnav_adj": 0.8639,
+   "premium_gross": -23.0,
+   "premium_adj": -13.61,
+   "hype_per_share": 0.14602,
+   "nav_per_share_gross": 10.065,
+   "nav_per_share_adj": 8.971
   }
  ]
 }
