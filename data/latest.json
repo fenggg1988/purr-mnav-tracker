@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T14:53:33+08:00",
+ "updated_at": "2026-12-27T14:54:43+08:00",
  "date": "2026-12-27",
  "purr_price": 8.46,
- "hype_price": 68.9345,
+ "hype_price": 68.9375,
  "purr_source": "stockanalysis",
  "fundamentals": {
   "hype_holdings": {
@@ -31,11 +31,11 @@
   }
  },
  "market_cap": 1700460000.0,
- "gross_nav": 2155827575.0,
- "adj_nav": 1935827575.0,
- "mnav_gross": 0.7888,
+ "gross_nav": 2155915625.0,
+ "adj_nav": 1935915625.0,
+ "mnav_gross": 0.7887,
  "mnav_adj": 0.8784,
- "premium_gross": -21.12,
+ "premium_gross": -21.13,
  "premium_adj": -12.16,
  "hype_per_share": 0.14602,
  "nav_per_share_gross": 10.726,
