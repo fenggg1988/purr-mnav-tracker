@@ -2831,20 +2831,20 @@
   },
   {
    "date": "2026-12-30",
-   "timestamp": "2026-12-30T16:57:37+08:00",
+   "timestamp": "2026-12-30T23:43:44+08:00",
    "purr_price": 7.47,
-   "hype_price": 64.9385,
+   "hype_price": 64.8185,
    "purr_source": "stockanalysis",
    "market_cap": 1501470000.0,
-   "gross_nav": 2038544975.0,
-   "adj_nav": 1818544975.0,
-   "mnav_gross": 0.7365,
-   "mnav_adj": 0.8256,
-   "premium_gross": -26.35,
-   "premium_adj": -17.44,
+   "gross_nav": 2035022975.0,
+   "adj_nav": 1815022975.0,
+   "mnav_gross": 0.7378,
+   "mnav_adj": 0.8272,
+   "premium_gross": -26.22,
+   "premium_adj": -17.28,
    "hype_per_share": 0.14602,
-   "nav_per_share_gross": 10.142,
-   "nav_per_share_adj": 9.047
+   "nav_per_share_gross": 10.124,
+   "nav_per_share_adj": 9.03
   }
  ]
 }
