@@ -2873,20 +2873,20 @@
   },
   {
    "date": "2027-01-01",
-   "timestamp": "2027-01-01T15:49:14+08:00",
+   "timestamp": "2027-01-01T15:54:23+08:00",
    "purr_price": 7.96,
-   "hype_price": 70.2435,
+   "hype_price": 70.2555,
    "purr_source": "stockanalysis",
    "market_cap": 1599960000.0,
-   "gross_nav": 2194246725.0,
-   "adj_nav": 1974246725.0,
-   "mnav_gross": 0.7292,
-   "mnav_adj": 0.8104,
-   "premium_gross": -27.08,
-   "premium_adj": -18.96,
+   "gross_nav": 2194598925.0,
+   "adj_nav": 1974598925.0,
+   "mnav_gross": 0.729,
+   "mnav_adj": 0.8103,
+   "premium_gross": -27.1,
+   "premium_adj": -18.97,
    "hype_per_share": 0.14602,
-   "nav_per_share_gross": 10.917,
-   "nav_per_share_adj": 9.822
+   "nav_per_share_gross": 10.918,
+   "nav_per_share_adj": 9.824
   }
  ]
 }
